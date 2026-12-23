@@ -27,6 +27,6 @@ Incoming US Undergraduate (Class of 2031) • Physics / Computer Science / Mathe
 ---
 
 ### Links & Verification
-* **FTC #33739 Build & Code Archive:** [https://github.com](https://github.com)
+* **FTC #33739 Build & Code Archive:** [https://github.com/ftc-33739-build-arhive](https://github.com/ftc-33739-build-archive)
 * **Team Instagram & 7-Min Documentary Reel:** [@ftc_kvrohtak](https://instagram.com)
 * **Contact:** aaryankhokhar3@gmail.com
